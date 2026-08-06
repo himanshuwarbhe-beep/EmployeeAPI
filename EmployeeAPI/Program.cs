@@ -1,4 +1,5 @@
-var builder = WebApplication.CreateBuilder(args);
+git fetch origin
+git switch --track origin/devvar builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
